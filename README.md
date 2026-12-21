@@ -1,0 +1,1 @@
+# N-rmin-qrup3-hesabat
